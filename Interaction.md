@@ -2,7 +2,7 @@
 <br>
 Hello!
 
-Welcome to Caelum voting.
+Welcome to Caelum Wiki.
 
 To vote from your wallet you will need a metamask extension in your browser. Please refer to your browser manual how to add one.
 
