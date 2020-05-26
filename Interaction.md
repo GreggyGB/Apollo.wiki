@@ -13,12 +13,12 @@ Now metamask should ask you for your private key, paste it in and confirm.
 Now you should have your wallet connected to ethereum network and balance in your metamask should be your eth balance.
 
 # Connecting to Caelum network
-To connect to Caelum network you need to click on top "Network select" dropdown and then click add Custom RPC.
-Network name: CLMP
-New RPC URL: https://rpc.caelumcommunity.eu
-ChainID: 159
-Symbol: CLMP
-Block Explorer URL: https://scan.caelumfoundation.com
+To connect to Caelum network you need to click on top "Network select" dropdown and then click add Custom RPC.<br>
+Network name: CLMP <br>
+New RPC URL: https://rpc.caelumcommunity.eu<br>
+ChainID: 159<br>
+Symbol: CLMP<br>
+Block Explorer URL: https://scan.caelumfoundation.com<br>
 Press Save
 
 Metamask balance should show your CLMP balance.
