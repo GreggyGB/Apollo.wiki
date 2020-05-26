@@ -1,4 +1,5 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcaelumproject.io%2F&psig=AOvVaw1USo3nH7UFnWM58_iteyjC&ust=1590590430065000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJjimqDh0ekCFQAAAAAdAAAAABAD)<br>
+![](https://caelumproject.io/assets/images/caelum-200x200.png)
+<br>
 Hello!
 
 Welcome to Caelum voting.
