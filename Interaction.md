@@ -1,0 +1,26 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcaelumproject.io%2F&psig=AOvVaw1USo3nH7UFnWM58_iteyjC&ust=1590590430065000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJjimqDh0ekCFQAAAAAdAAAAABAD)
+Hello!
+
+Welcome to Caelum voting.
+
+To vote from your wallet you will need a metamask extension in your browser. Please refer to your browser manual how to add one.
+
+# Adding your wallet to metamask
+In metamask connect to Ethereum network.
+In settings select import account using private key
+Now metamask should ask you for your private key, paste it in and confirm.
+
+Now you should have your wallet connected to ethereum network and balance in your metamask should be your eth balance.
+
+# Connecting to Caelum network
+To connect to Caelum network you need to click on top "Network select" dropdown and then click add Custom RPC.
+Network name: CLMP
+New RPC URL: https://rpc.caelumcommunity.eu
+ChainID: 159
+Symbol: CLMP
+Block Explorer URL: https://scan.caelumfoundation.com
+Press Save
+
+Metamask balance should show your CLMP balance.
+
+## You are now connected to Caelum network.
