@@ -4,7 +4,7 @@ Hello!
 
 Welcome to Caelum Wiki.
 
-To vote from your wallet you will need a metamask extension in your browser. Please refer to your browser manual how to add one.
+To interact with Caelum network from your wallet you will need a Metamask extension in your browser. Please refer to your browser manual how to add one.
 
 # Adding your wallet to Metamask
 In metamask connect to Ethereum network.<br>
