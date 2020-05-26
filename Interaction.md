@@ -23,4 +23,4 @@ Press Save
 
 Metamask balance should show your CLMP balance.
 
-## You are now connected to Caelum network.
+_You are now connected to Caelum network._
